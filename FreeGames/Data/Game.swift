@@ -16,12 +16,14 @@ struct Game: Codable {
     let shortDescription: String
     let description: String?
     let profileUrl: String
+    let gameUrl: String
     let systemRequirements: SystemRequirements?
     let screenshots: [Screenshot]?
     
     enum CodingKeys: String, CodingKey {
         case shortDescription = "short_description"
         case profileUrl = "freetogame_profile_url"
+        case gameUrl = "game_url"
         case systemRequirements = "minimum_system_requirements"
         case id, title, thumbnail, genre, platform, developer, publisher, description, screenshots
     }

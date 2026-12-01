@@ -94,4 +94,23 @@ class DetailViewController: UIViewController, UICollectionViewDataSource {
             }
         }
     }
+    
+    @IBAction func playButtonClicked(_ sender: Any) {
+        if let url = URL(string: game.gameUrl), UIApplication.shared.canOpenURL(url) {
+            UIApplication.shared.open(url)
+        }
+    }
+    
+    @IBAction func shareButtonClicked(_ sender: Any) {
+        // text to share
+        let text = "Look what game is free: \(game.profileUrl)"
+        
+        // set up activity view controller
+        let textToShare = [ text ]
+        let activityViewController = UIActivityViewController(activityItems: textToShare, applicationActivities: nil)
+        activityViewController.popoverPresentationController?.sourceView = self.view // so that iPads won't crash
+        
+        // present the view controller
+        self.present(activityViewController, animated: true, completion: nil)
+    }
 }

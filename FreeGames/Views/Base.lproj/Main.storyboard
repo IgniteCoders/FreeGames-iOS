@@ -534,11 +534,31 @@
                                 <viewLayoutGuide key="contentLayoutGuide" id="udJ-b5-4th"/>
                                 <viewLayoutGuide key="frameLayoutGuide" id="4gM-ha-jYB"/>
                             </scrollView>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OC7-zv-Ffn">
+                                <rect key="frame" x="0.0" y="1523" width="393" height="44"/>
+                                <items>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="Z2J-oF-NLd"/>
+                                    <barButtonItem title="Play" style="done" id="8gP-Kg-EFb">
+                                        <connections>
+                                            <action selector="playButtonClicked:" destination="nAd-en-Qdh" id="Yo8-DU-aPv"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem style="plain" systemItem="flexibleSpace" id="O7f-Bs-5iO"/>
+                                    <barButtonItem title="Share" image="square.and.arrow.up" catalog="system" id="mGT-J9-cqk">
+                                        <connections>
+                                            <action selector="shareButtonClicked:" destination="nAd-en-Qdh" id="gjN-al-z9l"/>
+                                        </connections>
+                                    </barButtonItem>
+                                </items>
+                            </toolbar>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Jr5-on-VpY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
+                            <constraint firstItem="OC7-zv-Ffn" firstAttribute="leading" secondItem="NAD-LN-J3F" secondAttribute="leading" id="3Q2-Yy-3kq"/>
                             <constraint firstItem="5Hi-H8-iOF" firstAttribute="top" secondItem="NAD-LN-J3F" secondAttribute="top" id="3gy-gv-l18"/>
+                            <constraint firstItem="Jr5-on-VpY" firstAttribute="bottom" secondItem="OC7-zv-Ffn" secondAttribute="bottom" id="81j-CM-pt8"/>
+                            <constraint firstAttribute="trailing" secondItem="OC7-zv-Ffn" secondAttribute="trailing" id="9NI-9Q-Igf"/>
                             <constraint firstAttribute="bottom" secondItem="5Hi-H8-iOF" secondAttribute="bottom" id="Lmw-to-6fK"/>
                             <constraint firstAttribute="trailing" secondItem="5Hi-H8-iOF" secondAttribute="trailing" id="Ve1-PD-0Ar"/>
                             <constraint firstItem="5Hi-H8-iOF" firstAttribute="leading" secondItem="NAD-LN-J3F" secondAttribute="leading" id="l0Z-EC-uvr"/>
@@ -596,6 +616,7 @@
         <image name="desktopcomputer" catalog="system" width="128" height="104"/>
         <image name="gearshape" catalog="system" width="128" height="128"/>
         <image name="photo.artframe" catalog="system" width="128" height="97"/>
+        <image name="square.and.arrow.up" catalog="system" width="107" height="128"/>
         <systemColor name="secondaryLabelColor">
             <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
